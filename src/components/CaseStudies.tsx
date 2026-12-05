@@ -39,7 +39,7 @@ const cases: CaseItem[] = [
     task: 'Модернизация системы контроля качества на конвейере с интеграцией машинного зрения',
     solution: 'Развертывание 48 панельных ПК IPC-7200 с GPU-ускорением для анализа дефектов в реальном времени',
     result: 'Повышение выявления дефектов на 95%, сокращение брака на 60%',
-    image: 'https://chudo.tech/wp-content/uploads/Snimok-ekrana-2024-11-02-v-09.29.54-copy.jpg',
+    image: 'https://ru.app.mozg.world/media/sC2rKWPdRyKONMwo0dHEkIwPPBdgM2hhJt8TZVyqwtCG0m6MZvADYtwJB9N3gYV.jpg',
     highlight: { performance: '+40%', downtime: '-70%', timeline: '2 месяца' },
     details: {
       equipment: ['48x IPC-7200 Panel PCs', 'NVIDIA Jetson AGX Xavier', '4K Industrial Cameras', 'PoE+ Switches'],

@@ -26,7 +26,7 @@ const HeroBackground = () => {
       <div 
         className="absolute inset-0 z-0"
         style={{
-          backgroundImage: 'url(https://img.freepik.com/free-photo/innovative-futuristic-classroom-students_23-2150906264.jpg?semt=ais_hybrid&w=740&q=80)',
+          backgroundImage: 'url(https://ru.app.mozg.world/media/sLHt4t2VL4lxeiGC0ddZdZD37f9Ja0Ttj67tQh4jFwf3Lh8Lkit7yPhnUFrYcXe.jpg)',
           backgroundSize: 'cover',
           backgroundPosition: 'center 30%',
           backgroundRepeat: 'no-repeat'
